@@ -1,0 +1,3 @@
+/home/vadim11111/BSU/bsu_numerical_methods/Lab3/build/CMakeFiles/gauss_solver.dir
+/home/vadim11111/BSU/bsu_numerical_methods/Lab3/build/CMakeFiles/edit_cache.dir
+/home/vadim11111/BSU/bsu_numerical_methods/Lab3/build/CMakeFiles/rebuild_cache.dir

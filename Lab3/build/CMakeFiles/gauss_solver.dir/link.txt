@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/gauss_solver.dir/main.cpp.o -o gauss_solver 
